@@ -1,0 +1,10 @@
+// cl-iter-combinator-stage-5182: Test Suite
+import "../itc_5182.zk"
+
+fn test_run():
+    res := perm_rank_5182(5, 3, 2)
+    if res != ((15 + 2) * 31 + 5182) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-iter-combinator-stage-5182!")

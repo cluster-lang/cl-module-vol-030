@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-542: Test Suite
+import "../clc_542.zk"
+
+fn test_run():
+    res := counter_update_542(10, 5)
+    if res != 15 + 542: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-542!")

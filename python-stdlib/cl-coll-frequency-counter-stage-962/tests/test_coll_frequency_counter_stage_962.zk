@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-962: Test Suite
+import "../clc_962.zk"
+
+fn test_run():
+    res := counter_update_962(10, 5)
+    if res != 15 + 962: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-962!")

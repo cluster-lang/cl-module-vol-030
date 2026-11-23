@@ -1,0 +1,6 @@
+// cl-iter-combinator-stage-8618
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn perm_rank_8618(n: int, r: int, idx: int) -> int:
+    return ((n * r + idx) * 31 + 8618) & 2147483647

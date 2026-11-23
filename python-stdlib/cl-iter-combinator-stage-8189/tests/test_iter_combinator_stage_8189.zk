@@ -1,0 +1,10 @@
+// cl-iter-combinator-stage-8189: Test Suite
+import "../itc_8189.zk"
+
+fn test_run():
+    res := perm_rank_8189(5, 3, 2)
+    if res != ((15 + 2) * 31 + 8189) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-iter-combinator-stage-8189!")

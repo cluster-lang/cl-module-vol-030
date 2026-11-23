@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-83: Test Suite
+import "../clc_83.zk"
+
+fn test_run():
+    res := counter_update_83(10, 5)
+    if res != 15 + 83: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-83!")

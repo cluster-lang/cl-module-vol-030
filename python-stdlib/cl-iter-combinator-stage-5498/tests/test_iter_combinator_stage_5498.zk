@@ -1,0 +1,10 @@
+// cl-iter-combinator-stage-5498: Test Suite
+import "../itc_5498.zk"
+
+fn test_run():
+    res := perm_rank_5498(5, 3, 2)
+    if res != ((15 + 2) * 31 + 5498) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-iter-combinator-stage-5498!")

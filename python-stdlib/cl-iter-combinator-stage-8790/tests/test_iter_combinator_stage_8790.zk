@@ -1,0 +1,10 @@
+// cl-iter-combinator-stage-8790: Test Suite
+import "../itc_8790.zk"
+
+fn test_run():
+    res := perm_rank_8790(5, 3, 2)
+    if res != ((15 + 2) * 31 + 8790) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-iter-combinator-stage-8790!")

@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-116: Test Suite
+import "../clc_116.zk"
+
+fn test_run():
+    res := counter_update_116(10, 5)
+    if res != 15 + 116: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-116!")

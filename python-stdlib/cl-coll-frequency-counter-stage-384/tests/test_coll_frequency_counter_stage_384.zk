@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-384: Test Suite
+import "../clc_384.zk"
+
+fn test_run():
+    res := counter_update_384(10, 5)
+    if res != 15 + 384: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-384!")
